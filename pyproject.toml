@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "supplyshock"
+version = "0.1.0"
+description = "Shock propagation, systemic risk and agent-based recovery in firm-level supply networks"
+authors = [{ name = "Peiman Ghasemi" }]
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scipy", "mesa>=3,<4", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
